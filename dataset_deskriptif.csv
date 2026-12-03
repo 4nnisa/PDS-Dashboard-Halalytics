@@ -1,0 +1,16 @@
+﻿artikel_no,studi,variabel,n,min,maks,mean,sd,skala,halaman_bukti,catatan
+4,Lego-Lego,Kuliner halal (X1),200,24,40,33.12,4.759,Skor jumlah 8 item Likert 1-5,PDF 5,
+4,Lego-Lego,Kesadaran halal (X2),200,21,35,32.1,3.169,Skor jumlah 7 item,PDF 5,
+4,Lego-Lego,E-WOM (X3),200,20,40,33.78,4.704,Skor jumlah 8 item,PDF 5,
+4,Lego-Lego,Keputusan berkunjung (Y),200,25,45,37.97,4.727,Skor jumlah 9 item,PDF 5,
+3,Bali,Kemudahan akses makanan-minuman halal (X1),123,1,5,1.99,0.839,Likert 1-5,PDF 3,Konsistensi dengan hasil regresi diragukan
+3,Bali,Fasilitas (X2),123,1,5,2.3,0.864,Likert 1-5,PDF 3,
+3,Bali,Minat berkunjung (Y),123,1,5,2.04,0.66,Likert 1-5,PDF 3,
+8,Han dkk.,Halal food availability,326,,,4.824,1.582,Likert 7,PDF 7,
+8,Han dkk.,Halal food health/nutrition,326,,,4.399,1.594,Likert 7,PDF 7,
+8,Han dkk.,Halal food accreditation,326,,,4.747,1.552,Likert 7,PDF 7,
+8,Han dkk.,Halal food cleanness/safety/hygiene,326,,,4.848,1.381,Likert 7,PDF 7,
+8,Han dkk.,Destination trust,326,,,4.405,1.349,Likert 7,PDF 7,
+8,Han dkk.,Destination attachment,326,,,4.704,1.206,Likert 7,PDF 7,"SD sama dengan image (1,206): mungkin salah ketik"
+8,Han dkk.,Halal-friendly destination image,326,,,4.432,1.206,Likert 7,PDF 7,"Mean sama dengan retensi (4,432): mungkin salah ketik"
+8,Han dkk.,Muslim traveler retention,326,,,4.432,1.387,Likert 7,PDF 7,

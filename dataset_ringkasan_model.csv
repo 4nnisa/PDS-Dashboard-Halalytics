@@ -1,0 +1,24 @@
+﻿artikel_no,studi,n,tipe_model,ukuran,nilai,halaman_bukti
+2,Solo,150,SEM-PLS,R2 Keaslian destinasi,0.593,PDF 10
+2,Solo,150,SEM-PLS,R2 Kesetiaan destinasi,0.736,PDF 10
+3,Bali,123,Regresi berganda,R2,0.338,PDF 6
+3,Bali,123,Regresi berganda,Adjusted R2,0.327,PDF 6
+3,Bali,123,Regresi berganda,F hitung,30.668,PDF 6
+3,Bali,123,Regresi berganda,Konstanta,3.807,PDF 5-6
+4,Lego-Lego,200,Regresi berganda,R2,0.651,PDF 10
+4,Lego-Lego,200,Regresi berganda,Adjusted R2,0.645,PDF 10
+4,Lego-Lego,200,Regresi berganda,F hitung,122.937,PDF 10
+4,Lego-Lego,200,Regresi berganda,Konstanta,2.929,PDF 9
+4,Lego-Lego,200,Regresi berganda,Std. error estimasi,2.81764,PDF 10
+5,Tokyo,103,Regresi sederhana,R2,0.545,PDF 7
+5,Tokyo,103,Regresi sederhana,Adjusted R2,0.541,PDF 7
+5,Tokyo,103,Regresi sederhana,Konstanta,6.573,PDF 6
+5,Tokyo,103,Regresi sederhana,Std. error estimasi,2.671,PDF 7
+8,Han dkk.,326,SEM,R2 Muslim traveler retention,0.765,PDF 8
+8,Han dkk.,326,SEM,R2 Destination attachment,0.372,PDF 8
+8,Han dkk.,326,SEM,R2 Destination trust,0.213,PDF 8
+9,Sumatera Barat,500,PLS-SEM,R2 Environmental awareness,0.12,PDF 4
+9,Sumatera Barat,500,PLS-SEM,R2 Resilience,0.3,PDF 4
+9,Sumatera Barat,500,PLS-SEM,R2 Attitude,0.31,PDF 4
+9,Sumatera Barat,500,PLS-SEM,R2 Self-efficacy,0.44,PDF 4
+9,Sumatera Barat,500,PLS-SEM,R2 Repurchase intention,0.41,PDF 4

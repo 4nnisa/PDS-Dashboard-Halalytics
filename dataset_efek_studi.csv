@@ -1,0 +1,41 @@
+﻿id,artikel_no,studi,negara_lokasi,n,skala,metode,prediktor,outcome,tipe_efek,nilai,statistik_uji,p_value_dilaporkan,keputusan_penulis,halaman_bukti,catatan
+1,1,Spanyol (Pradana dkk.),Spanyol,500,Likert (poin tidak disebut),PLS-SEM,Halal credence,Attitude,Path coefficient,0.689,,0.000,Signifikan,PDF 4,
+2,1,Spanyol (Pradana dkk.),Spanyol,500,Likert (poin tidak disebut),PLS-SEM,Halal credence,Purchase intention,Path coefficient,0.052,,0.059,Tidak signifikan,PDF 4,
+3,1,Spanyol (Pradana dkk.),Spanyol,500,Likert (poin tidak disebut),PLS-SEM,Need for cognition,Attitude,Path coefficient,0.245,,0.003,Signifikan,PDF 4,
+4,1,Spanyol (Pradana dkk.),Spanyol,500,Likert (poin tidak disebut),PLS-SEM,Need for cognition,Purchase intention,Path coefficient,-0.054,,0.070,Tidak signifikan,PDF 4,
+5,1,Spanyol (Pradana dkk.),Spanyol,500,Likert (poin tidak disebut),PLS-SEM,Attitude,Purchase intention,Path coefficient,0.996,,0.000,Signifikan,PDF 4,Nilai sangat tinggi; baris di tabel asli berlabel 'PI->PI'
+6,2,Solo (Isqorini dkk.),Indonesia,150,Likert 1-5,PLS-SEM,Citra destinasi,Keaslian destinasi,Path coefficient,0.77,t=16.217,0.000,Signifikan,PDF 11-12,
+7,2,Solo (Isqorini dkk.),Indonesia,150,Likert 1-5,PLS-SEM,Keaslian destinasi,Kesetiaan destinasi,Path coefficient,0.48,t=6.394,0.000,Signifikan,PDF 11-12,
+8,2,Solo (Isqorini dkk.),Indonesia,150,Likert 1-5,PLS-SEM,Citra destinasi,Kesetiaan destinasi,Path coefficient,0.432,t=4.943,0.000,Signifikan,PDF 11-12,
+9,2,Solo (Isqorini dkk.),Indonesia,150,Likert 1-5,PLS-SEM,Citra -> Keaslian -> Kesetiaan (tidak langsung),Kesetiaan destinasi,Indirect effect,0.37,,0.000,Signifikan,PDF 13,
+10,3,Bali (Maba dkk.),Indonesia,123,Likert 1-5,Regresi berganda (B tidak terstandar),Kemudahan akses makanan-minuman halal,Minat berkunjung,B,0.136,t=1.920; Beta=0.157,0.057,Tidak signifikan,PDF 5-7,"Abstrak menyebut signifikan; tabel menunjukkan p=0,057"
+11,3,Bali (Maba dkk.),Indonesia,123,Likert 1-5,Regresi berganda (B tidak terstandar),Fasilitas,Minat berkunjung,B,0.221,t=6.059; Beta=0.497,<0.001,Signifikan,PDF 5-7,
+12,4,Lego-Lego (Deviyanti dkk.),Indonesia,200,Likert 1-5 (skor jumlah),Regresi berganda (B tidak terstandar),Kuliner halal,Keputusan berkunjung,B,0.162,t=3.273; Beta=0.163; SE=0.049,0.001,Signifikan,PDF 9,
+13,4,Lego-Lego (Deviyanti dkk.),Indonesia,200,Likert 1-5 (skor jumlah),Regresi berganda (B tidak terstandar),Kesadaran halal,Keputusan berkunjung,B,0.359,t=4.479; Beta=0.241; SE=0.080,<0.001,Signifikan,PDF 9,
+14,4,Lego-Lego (Deviyanti dkk.),Indonesia,200,Likert 1-5 (skor jumlah),Regresi berganda (B tidak terstandar),E-WOM,Keputusan berkunjung,B,0.538,t=9.202; Beta=0.533; SE=0.058,<0.001,Signifikan,PDF 9,
+15,5,Tokyo (Jovita dkk.),Jepang (responden Indonesia),103,Likert 1-5,Regresi sederhana,Wisata kuliner halal,Minat berkunjung,B,0.518,t=11.002; Beta=0.738; SE=0.047,<0.001,Signifikan,PDF 6,
+16,6,Korea halal street food (Abu Bakar dkk.),Korea Selatan (responden Malaysia),142,Likert 5 poin,Korelasi Spearman,Attitude,Purchase intention,Spearman rho,0.142,,<0.001 (dilaporkan),Signifikan (dilaporkan),PDF 7,Signifikansi dipertanyakan untuk nilai rho sekecil ini
+17,6,Korea halal street food (Abu Bakar dkk.),Korea Selatan (responden Malaysia),142,Likert 5 poin,Korelasi Spearman,Subjective norm,Purchase intention,Spearman rho,0.137,,<0.001 (dilaporkan),Signifikan (dilaporkan),PDF 7,
+18,6,Korea halal street food (Abu Bakar dkk.),Korea Selatan (responden Malaysia),142,Likert 5 poin,Korelasi Spearman,Perceived behavioural control,Purchase intention,Spearman rho,0.029,,<0.001 (dilaporkan),Signifikan (dilaporkan),PDF 7,"Nilai 0,029 hampir nol; pelaporan p<0,001 tidak konsisten"
+19,6,Korea halal street food (Abu Bakar dkk.),Korea Selatan (responden Malaysia),142,Likert 5 poin,Korelasi Spearman,Consumer awareness,Purchase intention,Spearman rho,0.179,,<0.001 (dilaporkan),Signifikan (dilaporkan),PDF 7-8,
+20,8,Korea halal food performance (Han dkk.),Korea Selatan,326,Likert 7,SEM (standardized),Halal food performance,Destination trust,Standardized path,0.461,t=7.799,<0.01,Signifikan,PDF 8,
+21,8,Korea halal food performance (Han dkk.),Korea Selatan,326,Likert 7,SEM (standardized),Halal food performance,Destination attachment,Standardized path,0.131,t=2.091,<0.05,Signifikan,PDF 8,
+22,8,Korea halal food performance (Han dkk.),Korea Selatan,326,Likert 7,SEM (standardized),Halal food performance,Muslim traveler retention,Standardized path,0.244,t=4.359,<0.01,Signifikan,PDF 8,
+23,8,Korea halal food performance (Han dkk.),Korea Selatan,326,Likert 7,SEM (standardized),Destination trust,Destination attachment,Standardized path,0.539,t=8.461,<0.01,Signifikan,PDF 8,
+24,8,Korea halal food performance (Han dkk.),Korea Selatan,326,Likert 7,SEM (standardized),Destination trust,Muslim traveler retention,Standardized path,0.439,t=6.547,<0.01,Signifikan,PDF 8,
+25,8,Korea halal food performance (Han dkk.),Korea Selatan,326,Likert 7,SEM (standardized),Destination attachment,Muslim traveler retention,Standardized path,0.379,t=4.884,<0.01,Signifikan,PDF 8,
+26,8,Korea halal food performance (Han dkk.),Korea Selatan,326,Likert 7,SEM (standardized),Halal food performance -> Trust -> Attachment (tidak langsung),Destination attachment,Indirect effect,0.248,,<0.01,Signifikan,PDF 8-9,
+27,8,Korea halal food performance (Han dkk.),Korea Selatan,326,Likert 7,SEM (standardized),Halal food performance -> Trust & Attachment (tidak langsung),Muslim traveler retention,Indirect effect,0.346,,<0.01,Signifikan,PDF 8-9,
+28,8,Korea halal food performance (Han dkk.),Korea Selatan,326,Likert 7,SEM (standardized),Halal food performance (total),Muslim traveler retention,Total effect,0.59,,<0.01,Signifikan,PDF 8,
+29,8,Korea halal food performance (Han dkk.),Korea Selatan,151,Likert 7,Multi-grup (image tinggi),Halal food performance,Destination trust,Standardized path,0.312,t=3.418,<0.01,Signifikan,PDF 9,Grup image tinggi
+30,8,Korea halal food performance (Han dkk.),Korea Selatan,175,Likert 7,Multi-grup (image rendah),Halal food performance,Destination trust,Standardized path,0.227,t=2.747,<0.01,Signifikan,PDF 9,"Grup image rendah; beda antar-grup signifikan (delta chi2=4.164, p<0.05)"
+31,8,Korea halal food performance (Han dkk.),Korea Selatan,151,Likert 7,Multi-grup (image tinggi),Halal food performance,Destination attachment,Standardized path,0.105,t=1.191,ns,Tidak signifikan,PDF 9,
+32,8,Korea halal food performance (Han dkk.),Korea Selatan,175,Likert 7,Multi-grup (image rendah),Halal food performance,Destination attachment,Standardized path,0.084,t=0.886,ns,Tidak signifikan,PDF 9,
+33,9,Sumatera Barat (Patrisia dkk.),Indonesia,500,Skala Likert (poin tidak disebut),PLS-SEM,Religiosity,Environmental awareness,Path coefficient,0.35,SD=0.044,***,Signifikan,PDF 5,
+34,9,Sumatera Barat (Patrisia dkk.),Indonesia,500,Skala Likert (poin tidak disebut),PLS-SEM,Religiosity,Attitude,Path coefficient,0.54,SD=0.040,***,Signifikan,PDF 5,
+35,9,Sumatera Barat (Patrisia dkk.),Indonesia,500,Skala Likert (poin tidak disebut),PLS-SEM,Religiosity,Resilience,Path coefficient,0.34,SD=0.055,***,Signifikan,PDF 5,
+36,9,Sumatera Barat (Patrisia dkk.),Indonesia,500,Skala Likert (poin tidak disebut),PLS-SEM,Religiosity,Self-efficacy,Path coefficient,0.27,SD=0.046,***,Signifikan,PDF 5,
+37,9,Sumatera Barat (Patrisia dkk.),Indonesia,500,Skala Likert (poin tidak disebut),PLS-SEM,Environmental awareness,Resilience,Path coefficient,0.24,SD=0.044,***,Signifikan,PDF 5,
+38,9,Sumatera Barat (Patrisia dkk.),Indonesia,500,Skala Likert (poin tidak disebut),PLS-SEM,Resilience,Attitude,Path coefficient,0.15,SD=0.054,***,Signifikan,PDF 5,
+39,9,Sumatera Barat (Patrisia dkk.),Indonesia,500,Skala Likert (poin tidak disebut),PLS-SEM,Attitude,Repurchase intention,Path coefficient,0.54,SD=0.057,***,Signifikan,PDF 5,
+40,9,Sumatera Barat (Patrisia dkk.),Indonesia,500,Skala Likert (poin tidak disebut),PLS-SEM,Self-efficacy,Repurchase intention,Path coefficient,0.15,SD=0.058,**,Signifikan,PDF 5,

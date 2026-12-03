@@ -1,0 +1,92 @@
+﻿artikel_no,studi,variabel,kategori,frekuensi,persen_dilaporkan,halaman_bukti,catatan
+1,Spanyol,Jenis kelamin,Laki-laki,262,52.4,PDF 3,
+1,Spanyol,Jenis kelamin,Perempuan,238,47.6,PDF 3,
+1,Spanyol,Usia,<26 tahun,62,32.9,PDF 3,"Jumlah frekuensi 230, tidak sama dengan N=500; persen jumlah 100"
+1,Spanyol,Usia,26-35 tahun,86,36.4,PDF 3,"Jumlah frekuensi 230, tidak sama dengan N=500; persen jumlah 100"
+1,Spanyol,Usia,36-45 tahun,82,30.7,PDF 3,"Jumlah frekuensi 230, tidak sama dengan N=500; persen jumlah 100"
+1,Spanyol,Status pernikahan,Menikah,216,43.2,PDF 3,
+1,Spanyol,Status pernikahan,Belum menikah,284,56.8,PDF 3,
+1,Spanyol,Wilayah Spanyol yang dikunjungi,Catalunya,183,36.6,PDF 3,"Persen Valencia tertulis 0,3 (seharusnya 3,0)"
+1,Spanyol,Wilayah Spanyol yang dikunjungi,Madrid,89,17.8,PDF 3,"Persen Valencia tertulis 0,3 (seharusnya 3,0)"
+1,Spanyol,Wilayah Spanyol yang dikunjungi,Andalucia,83,16.6,PDF 3,"Persen Valencia tertulis 0,3 (seharusnya 3,0)"
+1,Spanyol,Wilayah Spanyol yang dikunjungi,Valencia,15,0.3,PDF 3,"Persen Valencia tertulis 0,3 (seharusnya 3,0)"
+1,Spanyol,Wilayah Spanyol yang dikunjungi,Lainnya,130,26.0,PDF 3,"Persen Valencia tertulis 0,3 (seharusnya 3,0)"
+4,Lego-Lego,Jenis kelamin,Laki-laki,48,24,PDF 5,
+4,Lego-Lego,Jenis kelamin,Perempuan,152,76,PDF 5,
+4,Lego-Lego,Usia,14-17,7,4,PDF 5,
+4,Lego-Lego,Usia,18-21,90,45,PDF 5,
+4,Lego-Lego,Usia,22-25,40,20,PDF 5,
+4,Lego-Lego,Usia,26-29,63,32,PDF 5,
+4,Lego-Lego,Pendidikan,SD/MI,3,2,PDF 5,
+4,Lego-Lego,Pendidikan,SMP/MTs,5,3,PDF 5,
+4,Lego-Lego,Pendidikan,SMA/SMK,101,51,PDF 5,
+4,Lego-Lego,Pendidikan,Sarjana (S1),84,42,PDF 5,
+4,Lego-Lego,Pendidikan,Pascasarjana,7,4,PDF 5,
+4,Lego-Lego,Pekerjaan,Pelajar/Mahasiswa,113,56.5,PDF 5,
+4,Lego-Lego,Pekerjaan,PNS,6,3,PDF 5,
+4,Lego-Lego,Pekerjaan,Karyawan swasta,35,17.5,PDF 5,
+4,Lego-Lego,Pekerjaan,IRT,14,7,PDF 5,
+4,Lego-Lego,Pekerjaan,Wirausaha,18,9,PDF 5,
+4,Lego-Lego,Pekerjaan,Lainnya,14,7,PDF 5,
+4,Lego-Lego,Domisili,Makassar,108,54,PDF 5,
+4,Lego-Lego,Domisili,Luar Kota Makassar,92,46,PDF 5,
+6,Korea halal street food,Jenis kelamin,Laki-laki,74,52.1,PDF 6,
+6,Korea halal street food,Jenis kelamin,Perempuan,68,47.9,PDF 6,
+6,Korea halal street food,Usia,18-25,12,8.5,PDF 6,
+6,Korea halal street food,Usia,26-35,100,70.4,PDF 6,
+6,Korea halal street food,Usia,36-45,27,19.0,PDF 6,
+6,Korea halal street food,Usia,46 ke atas,3,2.1,PDF 6,
+6,Korea halal street food,Pekerjaan,Pegawai pemerintah,26,18.3,PDF 6,
+6,Korea halal street food,Pekerjaan,Swasta,45,31.7,PDF 6,
+6,Korea halal street food,Pekerjaan,Pelajar/mahasiswa,33,23.2,PDF 6,
+6,Korea halal street food,Pekerjaan,Pengusaha,29,20.4,PDF 6,
+6,Korea halal street food,Pekerjaan,Ibu rumah tangga,9,6.3,PDF 6,
+6,Korea halal street food,Pekerjaan,Tidak bekerja,0,0,PDF 6,
+6,Korea halal street food,Pendapatan bulanan,Tanpa pendapatan pribadi,18,12.7,PDF 6,Teks menyebut kategori RM3.600-RM4.500 untuk baris yang sama
+6,Korea halal street food,Pendapatan bulanan,Di bawah RM1.500,7,4.9,PDF 6,Teks menyebut kategori RM3.600-RM4.500 untuk baris yang sama
+6,Korea halal street food,Pendapatan bulanan,RM1.600-RM3.500,94,66.2,PDF 6,Teks menyebut kategori RM3.600-RM4.500 untuk baris yang sama
+6,Korea halal street food,Pendapatan bulanan,RM3.600-RM5.500,2,1.4,PDF 6,Teks menyebut kategori RM3.600-RM4.500 untuk baris yang sama
+6,Korea halal street food,Pendapatan bulanan,Di atas RM5.600,21,14.8,PDF 6,Teks menyebut kategori RM3.600-RM4.500 untuk baris yang sama
+6,Korea halal street food,Pendidikan,Sekolah menengah,2,1.4,PDF 6,
+6,Korea halal street food,Pendidikan,Menengah atas,42,29.6,PDF 6,
+6,Korea halal street food,Pendidikan,Sarjana,66,46.5,PDF 6,
+6,Korea halal street food,Pendidikan,Magister,31,21.8,PDF 6,
+6,Korea halal street food,Pendidikan,Pendidikan lebih tinggi,1,0.7,PDF 6,
+6,Korea halal street food,Tempat tinggal,Pedesaan,54,38.0,PDF 6,
+6,Korea halal street food,Tempat tinggal,Perkotaan,88,62.0,PDF 6,
+6,Korea halal street food,Status pernikahan,Lajang,103,72.5,PDF 7,
+6,Korea halal street food,Status pernikahan,Menikah,39,27.5,PDF 7,
+7,Malaysia (pilot),Jenis kelamin,Perempuan,53,53.0,PDF 6,
+7,Malaysia (pilot),Jenis kelamin,Laki-laki,47,47.0,PDF 6,
+7,Malaysia (pilot),Usia,18-28,30,30.0,PDF 6,
+7,Malaysia (pilot),Usia,29-39,56,56.0,PDF 6,
+7,Malaysia (pilot),Usia,40-50,12,12.0,PDF 6,
+7,Malaysia (pilot),Usia,51 ke atas,2,2.0,PDF 6,
+7,Malaysia (pilot),Lama tinggal,1-7 hari,30,30.0,PDF 6,
+7,Malaysia (pilot),Lama tinggal,8-14 hari,26,26.0,PDF 6,
+7,Malaysia (pilot),Lama tinggal,15-20 hari,20,20.0,PDF 6,
+7,Malaysia (pilot),Lama tinggal,21-27 hari,15,15.0,PDF 6,
+7,Malaysia (pilot),Lama tinggal,>28 hari,9,9.0,PDF 6,
+7,Malaysia (pilot),Kunjungan ulang,Tidak pernah,22,22.0,PDF 6,
+7,Malaysia (pilot),Kunjungan ulang,1 kali,23,23.0,PDF 6,
+7,Malaysia (pilot),Kunjungan ulang,2 kali,20,20.0,PDF 6,
+7,Malaysia (pilot),Kunjungan ulang,3 kali,25,25.0,PDF 6,
+7,Malaysia (pilot),Kunjungan ulang,>4 kali,10,10.0,PDF 6,
+8,Han dkk. (Korea),Jenis kelamin,Perempuan,,54.3,PDF 6,Frekuensi tidak disebut; n=326
+8,Han dkk. (Korea),Jenis kelamin,Laki-laki,,45.7,PDF 6,Frekuensi tidak disebut; n=326
+8,Han dkk. (Korea),Frekuensi kunjungan ke Korea,Sekali,,65.6,PDF 6,Kategori tidak saling lepas (kumulatif)
+8,Han dkk. (Korea),Frekuensi kunjungan ke Korea,Tiga kali atau kurang,,89.3,PDF 6,Kategori tidak saling lepas (kumulatif)
+8,Han dkk. (Korea),Tujuan perjalanan,Wisata,,55.2,PDF 6,
+8,Han dkk. (Korea),Tujuan perjalanan,Pendidikan,,36.2,PDF 6,
+8,Han dkk. (Korea),Tujuan perjalanan,Bisnis/lainnya,,8.6,PDF 6,
+8,Han dkk. (Korea),Pendapatan tahunan,< USD39.999,,77.9,PDF 6,
+8,Han dkk. (Korea),Pendapatan tahunan,USD40.000-99.999,,20.3,PDF 6,
+8,Han dkk. (Korea),Pendapatan tahunan,>= USD100.000,,1.8,PDF 6,
+8,Han dkk. (Korea),Pendidikan,Sarjana,,55.2,PDF 6,
+8,Han dkk. (Korea),Pendidikan,Pascasarjana,,28.8,PDF 6,
+8,Han dkk. (Korea),Pendidikan,SMA atau kurang,,16.0,PDF 6,
+8,Han dkk. (Korea),Pentingnya makanan halal saat memilih destinasi,Penting atau sangat penting,,87.1,PDF 6,
+9,Sumatera Barat,Ringkasan profil,"Pengeluaran < Rp7,5 juta/bulan",,91.4,PDF 4,Frekuensi tidak disebut; n=500
+9,Sumatera Barat,Ringkasan profil,Usia di bawah 35 tahun,,86.0,PDF 4,Frekuensi tidak disebut; n=500
+9,Sumatera Barat,Ringkasan profil,Berpendidikan sarjana,,95.2,PDF 4,Frekuensi tidak disebut; n=500
+9,Sumatera Barat,Ringkasan profil,Perempuan,,71.6,PDF 4,Frekuensi tidak disebut; n=500
